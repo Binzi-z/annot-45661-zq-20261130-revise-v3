@@ -1,0 +1,53 @@
+{
+  "title": "端点最小披露的操作冲突见证压缩",
+  "cases": [
+    {
+      "id": "reference",
+      "input": {
+        "ops": [
+          "open",
+          "revoke",
+          "read"
+        ],
+        "aliases": [
+          [
+            "h1",
+            "h2"
+          ]
+        ],
+        "order": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "boundary",
+      "input": {
+        "ops": [
+          "open",
+          "revoke",
+          "read"
+        ],
+        "aliases": [],
+        "order": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  "exercise": "两个公开动作相同不保证隐藏对象绑定会发生冲突"
+}
